@@ -1,0 +1,29 @@
+.root {
+  display: inline;
+}
+
+.word {
+  white-space: nowrap;
+}
+
+.ch {
+  position: relative;
+  display: inline-block;
+}
+
+.ch[data-glyph] {
+  color: transparent;
+  text-shadow: none;
+}
+
+.ch[data-glyph]::after {
+  content: attr(data-glyph);
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  text-align: center;
+  color: var(--accent-teal);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-shadow: none;
+}

@@ -1,0 +1,33 @@
+:root {
+  /* Core palette — Daylight Storm Control Room */
+  --bg-base: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #eaf0f6;
+  --border-subtle: #d8e0eb;
+  --border-strong: #b4c2d6;
+
+  --text-primary: #0b1320;
+  --text-muted: #475569;
+  --text-dim: #64748b;
+
+  --accent-teal: #0e9f8f;
+  --accent-teal-dim: rgba(14, 159, 143, 0.12);
+  --accent-yellow: #f2c94c;
+  --accent-yellow-ink: #0b1320;
+  --accent-yellow-dim: rgba(242, 201, 76, 0.24);
+
+  /* Typography */
+  --font-display: 'Archivo', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii — intentionally crisp, not pill/rounded everywhere */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Spacing & Layout */
+  --container-max: 1120px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --section-gap: clamp(3.5rem, 7vw, 5.5rem);
+}
